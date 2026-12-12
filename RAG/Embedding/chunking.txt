@@ -1,0 +1,69 @@
+Chunking
+
+what is Chunking?
+It converts or splits the document into small parts(chunks).
+
+why it is required and can we take the entire context?
+
+No, if we take entire context(document), during retrieval we wont be getting relevant
+chunks.
+
+Chunking helps to retrieve the correct chunks
+
+Chunking Technique
+
+1, Fixed size chunking
+2, chunk overlap or sliding window 
+3, Sentence based
+4, Paragraph based
+5, Recursive chunking
+6, Semantic chunking
+7, Document Structured chunking
+8, Agent -LLM based chunking
+
+
+1, Fixed size chunking
+context = stemming is a nlp Technique that reduces the words to its
+root form by removing prefixes or suffixes
+
+chunk_size = 20
+
+chunk 1 => stemming is a nlp Te
+chunk 2 => chnique that reduces
+chunk 3 => the words to its roo
+chunk 4 => t form by removing p
+chunk 5 => refixes or suffixes
+
+Drawback in fixed size chunking
+
+        1,break the word
+        2,No relation b/w chunks
+
+
+
+2, chunk overlap or sliding window 
+
+
+chunk_size=100
+overlap=it should be 20 -25% of the chunk_size
+
+if chunk_size = 100, overlap should 20-25
+
+context = 
+It converts or splits the document into small parts(chunks).why it is required and can we take the entire context?
+No, if we take entire context(document), during retrieval we wont be getting relevant
+chunks.
+
+chunk_size=50
+chunk_overlap=10
+
+chunk 1 = It converts or splits the document into small part
+chunk 2 =small parts(chunks).why it is required and can we
+chunk 3 = and can we take the entire context? No, if we take 
+
+
+Embedding
+An embedding is a list of numbers representing something, such as a word, sentence, or image.
+The numbers capture patterns or meaning learned from data.
+Similar items usually have similar embeddings.
+Computers use embeddings for tasks like semantic search, recommendations, and grouping related information.
