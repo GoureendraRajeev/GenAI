@@ -62,8 +62,3 @@ chunk 2 =small parts(chunks).why it is required and can we
 chunk 3 = and can we take the entire context? No, if we take 
 
 
-Embedding
-An embedding is a list of numbers representing something, such as a word, sentence, or image.
-The numbers capture patterns or meaning learned from data.
-Similar items usually have similar embeddings.
-Computers use embeddings for tasks like semantic search, recommendations, and grouping related information.
